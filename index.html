@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Earning — Watch Ads & Earn</title>
+  <meta name="description" content="Learn simple ways to earn money online by watching ads. Quick start guide, steps, and contact form.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/logo.svg" as="image">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <img src="assets/logo.svg" alt="Online Earning logo">
+        <span>Online Earning</span>
+      </a>
+      <nav class="nav">
+        <a href="#how">How It Works</a>
+        <a href="#video">Demo Video</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cta" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">
+        Get Started
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">🔥 Red & Black Theme</div>
+        <h1>Earn Money Online by Watching Ads</h1>
+        <p>Start your online earning journey today. Learn tested platforms and smart tips to maximize your income with minimal effort.</p>
+        <div class="actions">
+          <button class="cta" onclick="document.querySelector('#video').scrollIntoView({behavior:'smooth'})">Watch Demo</button>
+          <a class="brand" style="gap:8px" href="#how"><span style="color:#e5e7eb">See how it works →</span></a>
+        </div>
+      </div>
+      <div class="video-card" id="video">
+        <div class="embed-wrap">
+          <iframe loading="lazy" src="https://www.canva.com/design/DAGv7ocqbco/eyBTupXwK5yrUltSLS4tFg/watch?embed" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section" id="how">
+    <div class="container">
+      <h2>How It Works</h2>
+      <p class="lead">Just follow these three steps to start earning online by watching ads.</p>
+      <div class="steps">
+        <div class="card">
+          <h3>1) Sign Up</h3>
+          <p>Create your free account on recommended platforms.</p>
+          <div class="kpi"><span>Setup Time</span><strong>2–3 min</strong></div>
+        </div>
+        <div class="card">
+          <h3>2) Watch & Earn</h3>
+          <p>Watch short ads and complete simple tasks to collect points.</p>
+          <div class="kpi"><span>Avg. Session</span><strong>10–15 min</strong></div>
+        </div>
+        <div class="card">
+          <h3>3) Withdraw</h3>
+          <p>Redeem via JazzCash, Easypaisa, or bank transfer (where available).</p>
+          <div class="kpi"><span>Payout</span><strong>Instant–24h</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container contact">
+      <div>
+        <h2>Contact Us</h2>
+        <p class="lead">Questions or collaboration? Send us a message.</p>
+        <form id="contact-form">
+          <div class="form-row">
+            <div>
+              <label for="name">Name</label>
+              <input class="input" id="name" name="name" placeholder="Your name">
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input class="input" id="email" name="email" type="email" placeholder="name@example.com">
+            </div>
+          </div>
+          <div style="margin-top:10px">
+            <label for="message">Message</label>
+            <textarea class="textarea" id="message" name="message" placeholder="Write your message..."></textarea>
+          </div>
+          <button class="cta" type="submit">Send Message</button>
+        </form>
+      </div>
+      <div class="card">
+        <h3>Why Choose Us?</h3>
+        <p>We curate legit platforms, quick-start guides, and provide beginner-friendly support so you avoid scams and save time.</p>
+        <ul>
+          <li>✔ Curated & tested platforms</li>
+          <li>✔ Simple guides in Urdu/English</li>
+          <li>✔ Quick responses via email</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      © <span id="year"></span> Online Earning — All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
